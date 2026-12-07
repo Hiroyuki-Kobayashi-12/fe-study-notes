@@ -24,8 +24,8 @@
 
 ## 確定ルール
 
-- 毎朝テストmdを自動作成する（問題のみ、tests/）
-- 回答は answers/ に別ファイルで本人が記録する
+- 毎朝テストmdを自動作成する（問題のみ、tests/）。同時に answers/ へ回答用md（記入欄つき）も作る
+- 回答は answers/ の回答用mdに本人が記録する
 - 採点後に解説md（explanations/）＋説明画像1枚/日。画像はスペースに出し、GitHubへは本人が手動で images/ にしまう
 - 間違い・分からないは review/ に蓄積する
 - 7日目は総まとめ20問（weekly/、通常分の代わり）
@@ -38,3 +38,4 @@
 - Day 1解説：explanations/2026-12-06_day01.md
 - Day 1画像：images/2026-12-06_day01.png（本人が手動で配置済み、2026-12-06、GitHub commit 1ad671f）
 - Day 2テスト：tests/2026-12-07_day02.md
+- Day 2回答用：answers/2026-12-07_day02.md
